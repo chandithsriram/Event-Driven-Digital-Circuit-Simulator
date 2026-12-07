@@ -1,7 +1,7 @@
 # ======================================================================
 #  Event-Driven Digital Circuit Simulator and Execution Tracer
 #  Tcl/Tk 8.6  (works in TKCon on Windows)
-#  Gates: AND  OR  NOT  NAND  NOR  XOR
+#  Gates: AND  OR  NOT  NAND  NOR  XOR XNOR
 # ======================================================================
 package require Tk
 
